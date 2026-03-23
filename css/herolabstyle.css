@@ -1,0 +1,421 @@
+/* Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Cabin:ital,wght@0,400..700;1,400..700&family=Datatype:wght@100..900&display=swap');
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Base */
+body {
+    background-color: #F2F6FA;
+    font-family: 'Cabin', sans-serif;
+}
+
+/* Typography */
+h1 {
+    font-size: clamp(3rem, 10vw, 4.25rem);
+    text-align: center;
+}
+
+h2 {
+    font-size: clamp(1.8rem, 10vw, 3rem);
+    text-align: center;
+    padding-bottom: 24px
+    ;
+}
+
+h3 {
+    font-size: clamp(1rem, 10vw, 1.5rem);
+}
+
+h4 {
+    font-size: 1.5rem;
+    color: #e90000;
+}
+
+p {
+    font-size: clamp(1rem, 3vw, 1.25rem);
+}
+
+/* Container */
+.container {
+    max-width: 1224px;
+    margin: 0 auto;
+}
+
+/* Navbar */
+nav {
+    width: 100%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: white; 
+}
+
+#navBar {
+    max-width: 1224px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  
+    padding: 12px 0;
+}
+
+.logo img {
+    height: 40px;
+}
+
+.navigationLinks {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.navigationLinks li a{
+    text-decoration: none;
+    cursor: pointer;
+    font-weight: 500;
+    color: #333;
+}
+
+.navigationLinks li a:hover {
+    color: #e90000;
+}
+
+/* Hide hamburger on desktop */
+.menu-toggle {
+    display: none;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+
+
+
+/* Hero */
+#heroSection {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.heroDiv {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.heroDiv h1 span{
+    color: #e90000;
+}
+
+.heroDiv p {
+    margin: 20px 0;
+}
+
+.heroBtns {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.heroBtns button {
+    background-color: #e90000;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.heroBtns button:hover {
+    background-color: black;
+}
+
+/* Video */
+#aboutSection div {
+    text-align: center;
+}
+
+video {
+    width: 100%;
+    max-width: 1224px;
+}
+
+/* Services */
+#serviceSection {
+    padding-top: 80px;
+    text-align: center;
+    background-color: #f5f5f5;
+}
+
+#serviceSection h2{
+    max-width: 768px;
+    margin: auto;
+}
+
+.serviceCards {
+    max-width: 1224px;
+    margin: 0 auto 40px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background: #fff;
+    padding: 25px;
+    text-align: left;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card img {
+    width: 60px;
+    margin-bottom: 15px;
+}
+
+.card h4 {
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #555;
+    line-height: 1.5;
+}
+
+.lastP {
+    max-width: 800px;
+    text-align: center;
+    margin: 0 auto; 
+}
+
+/* How It Works */
+#howItWorkSection {
+    padding-top: 80px;
+}
+
+.sectionContainer {
+    max-width: 1224px;
+    margin: 0 auto;
+}
+
+.stepsContainer {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    margin-bottom: 60px;
+  
+}
+
+.stepsContainer:nth-child(even) {
+    flex-direction: row-reverse;
+}
+
+.sectionImage img {
+    max-width: 100%;
+}
+
+/* Pricing */
+.pricing-header {
+    text-align: center;
+    max-width: 1224px;
+    margin: 0 auto 20px;
+}
+#pricing {
+    padding: 60px 20px;
+}
+
+.pricing-container {
+    display: flex;
+    gap: 20px;
+    max-width: 1224px;
+    margin: 0 auto;
+    flex-wrap: wrap;
+}
+
+.pricing-card {
+    flex: 1;
+    min-width: 250px;
+    background: #fff;
+    padding: 30px 20px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.pricing-card h2{
+    text-align: left!important;
+    padding-top: 12px;
+}
+
+.pricing-card:hover {
+    transform: translateY(-5px);
+    border: 2px solid #e90000;
+}
+
+.pricing-card button {
+    margin-top: auto;
+    padding: 10px;
+    border: 2px solid #e90000;
+    background: transparent;
+    color: #e90000;
+    cursor: pointer;
+}
+
+.pricing-card button:hover {
+    background: #e90000;
+    color: #fff;
+}
+
+/* Contact */
+#Contact {
+    padding: 60px 20px;
+    text-align: center;
+    max-width: 1224px;
+    margin: 0 auto; 
+    
+}
+
+.contact-form {
+    display: flex;
+    gap: 10px;
+    margin: 20px auto 0;
+    max-width: 500px; /* keeps it clean */
+}
+
+.contact-form input {
+    flex: 1;
+    padding: 12px;
+    border: 1px solid #ccc;
+}
+
+.contact-form button {
+    padding: 12px 20px;
+    background: black;
+    color: white;
+    border: none;
+}
+
+.pricing-features {
+    list-style: none;   
+    padding: 0;         
+    margin: 20px 0;
+}
+
+/* Footer */
+#footer {
+    background: #ffffff;
+    padding: 40px 20px 20px;
+    width: 100%;
+}
+
+.footer-container {
+    max-width: 1224px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.footer-col h3 {
+    margin-bottom: 10px;
+}
+
+.footer-col p,
+.footer-col li {
+    font-size: 14px;
+    color: #333;
+}
+
+.footer-col ul {
+    list-style: none;
+}
+
+.footer-col li {
+    margin-bottom: 8px;
+}
+
+.footer-bottom {
+    max-width: 1224px;
+    margin: 20px auto 0;
+    text-align: center;
+    border-top: 1px solid #ddd;
+    padding-top: 10px;
+    font-size: 13px;
+}
+
+.footer-container a{
+    color: #333;
+}
+
+.footer-container a:hover{
+    color: #e90000;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .serviceCards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .stepsContainer {
+        flex-direction: column !important;
+        text-align: center;
+    }
+
+    .contact-form {
+        flex-direction: column;
+    }
+
+    .navigationLinks {
+        position: absolute;
+        top: 70px;
+        right: 0;
+        background: white;
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        padding: 20px 0;
+
+        display: none; /* hidden by default */
+    }
+
+    .navigationLinks.active {
+        display: flex; /* show when active */
+    }
+
+    .menu-toggle {
+        display: block; /* show hamburger */
+    }
+}
+
+@media (max-width: 600px) {
+    .serviceCards,
+    .pricing-card,
+    .footer-container {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-form {
+        flex-direction: column;
+    }
+}
